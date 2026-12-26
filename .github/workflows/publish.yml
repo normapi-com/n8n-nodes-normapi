@@ -79,13 +79,16 @@ jobs:
       # Read dist.attestations.url from the registry instead of constructing an
       # attestations URL: npm publishes the authoritative, version-specific link
       # in the packument, and a guessed path 404s and fails a healthy release.
+      #
+      # npm can take minutes to show a new version ("Your package is being processed"):
+      # 0.1.1 needed about three, so this waits up to six before calling it a failure.
       - name: Verify provenance was attached
         if: ${{ !inputs.dry_run }}
         run: |
           set -e
           NAME=$(node -p "require('./package.json').name")
           VERSION=$(node -p "require('./package.json').version")
-          for attempt in 1 2 3 4 5; do
+          for attempt in $(seq 1 18); do
             URL=$(npm view "$NAME@$VERSION" dist.attestations.url 2>/dev/null || true)
             if [ -n "$URL" ]; then
               STATUS=$(curl -s -o /dev/null -w "%{http_code}" "$URL")
@@ -97,7 +100,7 @@ jobs:
             else
               echo "no dist.attestations yet (attempt $attempt)"
             fi
-            sleep 10
+            sleep 20
           done
           echo "::error::$NAME@$VERSION has no provenance — trusted publishing did not engage"
           exit 1
