@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-normapi",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "n8n community node for NormAPI: create, validate and read German and French e-invoices (XRechnung, ZUGFeRD, Factur-X, Peppol BIS) against the official rules, with a plain-language explanation for every finding.",
   "keywords": [
     "n8n-community-node-package",
