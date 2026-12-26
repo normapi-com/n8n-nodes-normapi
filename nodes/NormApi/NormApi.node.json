@@ -1,0 +1,12 @@
+{
+	"node": "n8n-nodes-normapi.normApi",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Finance & Accounting"],
+	"resources": {
+		"credentialDocumentation": [
+			{ "url": "https://github.com/normapi-com/n8n-nodes-normapi#readme" }
+		],
+		"primaryDocumentation": [{ "url": "https://github.com/normapi-com/n8n-nodes-normapi#readme" }]
+	}
+}

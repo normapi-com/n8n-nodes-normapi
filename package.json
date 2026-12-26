@@ -1,0 +1,60 @@
+{
+  "name": "n8n-nodes-normapi",
+  "version": "0.1.0",
+  "description": "n8n community node for NormAPI: create, validate and read German and French e-invoices (XRechnung, ZUGFeRD, Factur-X, Peppol BIS) against the official rules, with a plain-language explanation for every finding.",
+  "keywords": [
+    "n8n-community-node-package",
+    "normapi",
+    "xrechnung",
+    "zugferd",
+    "factur-x",
+    "e-invoice",
+    "e-rechnung",
+    "en16931",
+    "peppol",
+    "kosit"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/normapi-com/n8n-nodes-normapi#readme",
+  "author": {
+    "name": "NormAPI",
+    "email": "kontakt@normapi.de"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/normapi-com/n8n-nodes-normapi.git"
+  },
+  "bugs": {
+    "url": "https://github.com/normapi-com/n8n-nodes-normapi/issues"
+  },
+  "scripts": {
+    "build": "n8n-node build",
+    "lint": "n8n-node lint",
+    "test": "npm run build && node --test test/*.test.js"
+  },
+  "files": [
+    "dist",
+    "!dist/tsconfig.tsbuildinfo",
+    "!dist/**/*.map"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/NormApiApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/NormApi/NormApi.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "1.7.4",
+    "eslint": "9.29.0",
+    "n8n-workflow": "3.7.3",
+    "prettier": "3.6.2",
+    "typescript": "5.9.3"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}

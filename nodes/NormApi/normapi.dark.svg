@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- The NormAPI seal for dark themes: the same open stamp in a lighter violet. -->
+  <path d="M 20 4 L 4 4 L 4 28 L 28 28 L 28 12" fill="none" stroke="#a9a4e8" stroke-width="3"/>
+  <rect x="12" y="12" width="8" height="8" fill="#a9a4e8"/>
+</svg>
