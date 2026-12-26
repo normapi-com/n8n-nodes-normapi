@@ -4,7 +4,9 @@ An [n8n](https://n8n.io) community node for [NormAPI](https://normapi.com): crea
 
 ## Installation
 
-In n8n: **Settings → Community Nodes → Install**, then enter `n8n-nodes-normapi`. See n8n's [community nodes guide](https://docs.n8n.io/integrations/community-nodes/installation/).
+In self-hosted n8n: **Instance settings → Community nodes → Install**, then enter `n8n-nodes-normapi`. See n8n's [community nodes guide](https://docs.n8n.io/integrations/community-nodes/installation/).
+
+From n8n 3.0 on, community nodes that n8n has not verified are off by default: set `N8N_UNVERIFIED_PACKAGES_ENABLED=true` on the instance first ([n8n 3.0 breaking changes](https://docs.n8n.io/changelog/v30-breaking-changes)). n8n Cloud offers only verified nodes, so this node is not available there yet.
 
 ## Credentials
 
